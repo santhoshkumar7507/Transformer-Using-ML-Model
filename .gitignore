@@ -1,0 +1,51 @@
+# Environments
+.venv/
+venv/
+env/
+venv.bak/
+env.bak/
+text-summarizer/venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Transformer models (Avoid large binary files)
+models/
+*.bin
+*.pt
+huggingface/
+text-summarizer/models/
+
+# Flask/Web
+instance/
+.webassets-cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code
+.vscode/
